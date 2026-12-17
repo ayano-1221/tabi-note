@@ -1,0 +1,17 @@
+.header{
+    background-color: var(--main-color);
+    display: flex;
+    align-items: center;
+    justify-content:space-between;
+    height: 5rem;
+    padding: 0 2rem;
+}
+
+.btn{
+    background-color: var(--accent-color);
+    padding: .7rem 1.3rem;
+    color: var(--white);
+    border-radius: var(--radius-small);
+    border: 2px solid var(--white);
+    
+}
