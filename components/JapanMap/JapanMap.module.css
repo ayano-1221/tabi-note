@@ -1,0 +1,16 @@
+.map {
+  width: 100%;
+  margin: 0 auto;
+}
+
+.map svg {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.map svg path {
+  stroke: #FFFEFB;
+  stroke-width: 1.5;
+  vector-effect: non-scaling-stroke;
+}

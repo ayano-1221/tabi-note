@@ -4,6 +4,7 @@
     height: 200px;
     background-size: cover;
     background-position: bottom;
+    background-repeat: no-repeat;
     text-align: center;
     color: var(--white);
 

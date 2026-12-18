@@ -1,3 +1,42 @@
-.main{
+/* .main{
     height: 100vh;
+} */
+
+.progress{
+    width: 7rem;
+    height: 7rem;
+    border-radius:50%;
+    background-color: var(--accent-color);
+    color: var(--white);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin:3rem 0  0 3rem;
+}
+
+.map{
+    max-width: 700px;
+    margin: -8rem 1rem 2rem 1rem ;
+}
+
+.progress p:first-child {
+    font-size: 1.1rem;
+    margin-bottom: 2px;
+}
+
+.progress p:nth-child(2) {
+    font-size: 1.8rem;
+    font-weight: 500;
+}
+
+.progress p:nth-child(3) {
+    padding-left: 2rem;
+}
+
+.btnGroup{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
 }

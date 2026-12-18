@@ -1,0 +1,74 @@
+
+.overlay {
+    position: fixed;
+    inset: 0;
+    z-index: 1000;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #68676797;
+    padding: 2rem;
+}
+
+.modal {
+    position: relative;
+    width: 100%;
+    max-width: 560px;
+    max-height: 80vh;
+    overflow-y: auto;
+    background: #eaffda;
+    border-radius: var(--radius-small);
+    padding: 2rem;
+}
+
+.modal h2 {
+    margin-bottom: 1rem;
+    /* color: #1C1200; */
+    font-size: 1.5rem;
+}
+
+.close {
+    position: absolute;
+    top: 16px;
+    right: 20px;
+    border: none;
+    background: none;
+    color: #1C1200;
+    font-size: 2rem;
+    cursor: pointer;
+}
+
+.list {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: .7rem;
+    padding: 0;
+    margin: 0;
+    /* list-style: none; */
+}
+
+.list button {
+    width: 100%;
+    padding: 12px 8px;
+    border: 1px solid #96B188;
+    border-radius: 8px;
+    background: #FFFEFB;
+    color: #1C1200;
+    cursor: pointer;
+    font-family: inherit;
+    transition: background 0.2s;
+}
+
+.list button:hover {
+    background: #E4EBDD;
+}
+
+@media (max-width: 600px) {
+    .modal {
+        padding: 32px 20px;
+    }
+
+    .list {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}

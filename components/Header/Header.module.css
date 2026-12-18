@@ -4,12 +4,12 @@
     align-items: center;
     justify-content:space-between;
     height: 5rem;
-    padding: 0 2rem;
+    padding: 0 1rem;
 }
 
 .btn{
     background-color: var(--accent-color);
-    padding: .7rem 1.3rem;
+    padding: .5rem 1rem;
     color: var(--white);
     border-radius: var(--radius-small);
     border: 2px solid var(--white);

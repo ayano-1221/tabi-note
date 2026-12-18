@@ -8,7 +8,7 @@ export default function Header() {
       <header className={styles.header}>
         <h1>
           <Link href="/">
-            <Image src="/logo.svg" alt="TabiNote" width={180} height={50} />
+            <Image src="/logo.svg" alt="TabiNote" width={150} height={50} />
           </Link>
         </h1>
 

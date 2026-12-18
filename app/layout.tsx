@@ -2,9 +2,9 @@ import type { Metadata } from 'next';
 import './globals.css';
 import styles from '@/app/page.module.css';
 import Image from 'next/image';
-import Header from '@/conponents/Header/Header';
+import Header from '@/components/Header/Header';
 import { Zen_Maru_Gothic } from 'next/font/google';
-import Footer from '@/conponents/Footer/Footer';
+import Footer from '@/components/Footer/Footer';
 
 const zenMaruGothic = Zen_Maru_Gothic({
   variable: '--font-zen-maru-gothic',

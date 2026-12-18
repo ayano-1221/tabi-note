@@ -1,0 +1,36 @@
+.btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: .5rem;
+
+    background-color: var(--white);
+    border: 2px solid var(--sub-color);
+    padding: .7rem 1rem;
+    border-radius: var(--radius-small);
+    transition: 0.3s;
+}
+
+.btn::after{
+    content: "";
+    display: inline-block;
+    width: 1rem;
+    height: 1rem;
+    background-image: url('/arrow-right.svg');
+    background-position: center;
+    filter: brightness(0) saturate(100%)
+    invert(6%) sepia(48%) saturate(1200%)
+    hue-rotate(4deg) brightness(30%);
+    transition: 0.3s;
+}
+
+
+.btn:hover {
+    background-color: var(--sub-color);
+        color: var(--white);
+    transform: translateY(-2px);
+}
+
+.btn:hover::after{
+    filter: brightness(0) invert(1);
+}
