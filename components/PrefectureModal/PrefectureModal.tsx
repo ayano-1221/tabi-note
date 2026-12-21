@@ -24,7 +24,12 @@ export default function PrefectureModal({ isOpen, onClose, visited, mode }: Prop
   // 県名を押したときの処理
   const handleSelect = (code: number) => {
     onClose();
-    router.push(`/prefectures/${code}`);
+
+    if (mode === 'visited') {
+      router.push(`/visited/${code}`);
+    } else {
+      router.push(`/unvisited/${code}`);
+    }
   };
 
   return (

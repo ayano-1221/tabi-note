@@ -1,0 +1,54 @@
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  width: 100%;
+  max-width: 500px;
+  margin: 0 auto;
+  padding: 3rem 1.5rem;
+}
+
+.formItem {
+  display: flex;
+  flex-direction: column;
+  gap: 0.7rem;
+}
+
+.formItem label {
+  font-weight: 500;
+}
+
+.formItem select,
+.formItem input,
+.formItem textarea {
+  width: 100%;
+  padding: 0.8rem;
+  border: none;
+  border-radius: var(--radius-small);
+  background-color: var(--white);
+  font: inherit;
+  color: var(--text-color);
+}
+
+.formItem textarea {
+  min-height: 120px;
+  resize: vertical;
+}
+
+.submitButton {
+  align-self: center;
+  padding: 0.7rem 1.5rem;
+  border: none;
+  border-radius: var(--radius-small);
+  background-color: var(--sub-color);
+  color: var(--white);
+  font: inherit;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.submitButton:hover {
+  background-color: var(--main-color);
+  transform: translateY(-2px);
+}

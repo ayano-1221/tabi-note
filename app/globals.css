@@ -61,3 +61,14 @@ ul,
 ol {
   list-style: none;
 }
+
+/* グリッドでフッターを下に固定 */
+.layout {
+  min-height: 100vh;
+  display: grid;
+  grid-template-rows: auto 1fr auto;
+}
+
+.layoutMain {
+  min-width: 0;
+}
