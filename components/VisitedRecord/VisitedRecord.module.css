@@ -1,0 +1,106 @@
+
+.page {
+    width: 100%;
+}
+
+.headerImage {
+    display: block;
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    object-position: center;
+}
+
+.main {
+    width: 100%;
+    max-width: 700px;
+    margin: 0 auto;
+    padding: 1rem;
+}
+
+
+.info {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    margin-top: 0.5rem;
+}
+
+.prefectureName {
+    display: flex;
+    align-items: center;
+    gap: 0.3rem;
+    font-size: 1.5rem;
+}
+
+.locationMark {
+    width: 2rem;
+    height: auto;
+}
+
+.visitDate {
+    display: flex;
+    align-items: center;
+    gap: 0.4rem;
+    font-size: 0.9rem;
+    white-space: nowrap;
+}
+
+.sectionTitle {
+    margin-top: 2rem;
+    margin-bottom: 0.8rem;
+    font-weight: 400;
+    font-size: 1rem;
+}
+
+.description {
+    min-height: 200px;
+    background-color: var(--white);
+    padding: 1rem;
+    border-radius: var(--radius-small);
+    white-space: pre-wrap;
+    line-height: 1.8;
+    overflow-wrap: anywhere;
+}
+
+.buttonWrap {
+    display: flex;
+    justify-content: right;
+    position: relative;
+    width: 80%;
+    margin: 4rem auto 2rem;
+    padding-top: 3rem;
+    font-size: .8rem;
+}
+
+.buttonWrap::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 1px;
+    background-color:var(--main-color);
+}
+
+.topInfo {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    margin-bottom: 1rem;
+}
+
+.editButton {
+    padding: 0.4rem 1rem;
+    border-radius: var(--radius-small);
+    background-color: var(--sub-color);
+    color: var(--white);
+    transition: 0.3s;
+}
+
+.editButton:hover {
+    background-color: var(--main-color);
+    transform: translateY(-2px);
+}

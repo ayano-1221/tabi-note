@@ -20,7 +20,6 @@ export default async function RecordPage({ params }: Props) {
 
   return (
     <main>
-      <h1>訪問記録を入力</h1>
       <RecordForm code={prefectureCode} />
     </main>
   );

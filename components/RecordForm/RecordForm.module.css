@@ -52,3 +52,38 @@
   background-color: var(--main-color);
   transform: translateY(-2px);
 }
+
+.dayTripLabel {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 0.5rem;
+  font-size: 0.9rem;
+  cursor: pointer;
+}
+
+.dayTripLabel input {
+  width: auto;
+  padding: 0;
+  margin: 0;
+  accent-color: var(--sub-color);
+}
+
+
+.deleteButton {
+    align-self: center;
+    padding: 0.7rem 1.5rem;
+    border: 1px solid var(--accent-color);
+    border-radius: var(--radius-small);
+    background-color: transparent;
+    color:var(--accent-color);
+    font: inherit;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.deleteButton:hover {
+    background-color: #c66b5c;
+    color: var(--white);
+    transform: translateY(-2px);
+}

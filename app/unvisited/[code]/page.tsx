@@ -15,8 +15,7 @@ export default async function UnvisitedPage({ params }: Props) {
   return (
     <>
       <div className={styles.page}>
-        <PrefectureDetail code={Number(code)} />
-
+        <PrefectureDetail code={Number(code)} label="未訪問" />
         <div className={styles.btnWrap}>
           <Link href={`/record/${code}`} className={styles.recordBtn}>
             記録する
