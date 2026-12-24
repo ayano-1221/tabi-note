@@ -1,21 +1,19 @@
-.header{
+.header {
     position: sticky;
     top: 0;
-    z-index: 100;
-
+    z-index: 1003;
     background-color: var(--main-color);
     display: flex;
     align-items: center;
-    justify-content:space-between;
+    justify-content: space-between;
     height: 4rem;
     padding: 0 1rem;
 }
 
-.btn{
-    background-color: var(--accent-color);
-    padding: .5rem 1rem;
-    color: var(--white);
-    border-radius: var(--radius-small);
-    border: 2px solid var(--white);
-    
+.logo {
+    position: absolute;
+    top:calc((4rem / 2) - (53px / 2));
+    left: 50%;
+    transform: translateX(-50%);
+    text-align: center;
 }

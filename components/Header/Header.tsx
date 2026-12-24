@@ -11,12 +11,13 @@ export default function Header() {
         <BackButton />
         <h1>
           <Link href="/">
-            <Image src="/logo.svg" alt="TabiNote" width={130} height={40} />
+            <div className={styles.logo}>
+              <Image src="/logo.svg" alt="TabiNote" width={130} height={40} />
+            </div>
           </Link>
         </h1>
-
-        <HamburgerMenu />
       </header>
+      <HamburgerMenu />
     </>
   );
 }

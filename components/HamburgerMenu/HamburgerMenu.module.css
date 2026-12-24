@@ -1,4 +1,6 @@
 .menuButton {
+    position: fixed;
+    z-index: 1008;
     display: flex;
     flex-direction: column;
     justify-content: space-between;
@@ -7,75 +9,73 @@
     border: none;
     background: transparent;
     cursor: pointer;
+    right: 1.5rem;
+    top:calc((4rem / 2) - (1.7rem / 2)); 
+    /* headerの高さ÷2 -　ボタン要素の高さ÷2 でヘッダーの真ん中にくる*/
 }
 
-.menuButton span{
+.menuButton span {
     display: block;
     background-color: var(--white);
     width: 100%;
     height: 0.1rem;
     border-radius: var(--radius-small);
-    
 }
 
-.overlay {
-    position: fixed;
-    inset: 0;
-    z-index: 1000;
-    background-color: rgba(0, 0, 0, 0.5);
-}
-
+/* メニュー本体 */
 .menu {
-    position: absolute;
-    top: 0;
+    position: fixed;
+    top:0;
     right: 0;
-    width: min(85%, 400px);
-    height: 100%;
-    padding: 2rem;
-    background-color: var(--white);
+    z-index: 1000;
+    width: min(90%, 600px);
+    height: 100vh;
+    padding: 6rem 1.5rem 2rem;
     overflow-y: auto;
-}
+    background: #e0edd0;
 
-.close {
-    display: block;
-    margin-left: auto;
-    border: none;
-    background: transparent;
-    font-size: 2rem;
-    cursor: pointer;
+    transform: translateX(100%);
+    transition: transform 0.3s ease;
+    scrollbar-width: none; 
 }
-
+.menuOpen {
+    transform: translateX(0);
+}
+/* 記録する */
 .recordButton {
     display: block;
-    padding: 1rem;
-    margin: 1rem 0 2rem;
+    padding: 0.7rem;
+    margin-bottom: 1.5rem;
     text-align: center;
-    text-decoration: none;
-    background-color: var(--main-color);
-    color: var(--text-color);
+    font-size: 1.3rem;
+    color: var(--white);
+    background: var(--accent-color);
+    border: 2px solid var(--white);
     border-radius: var(--radius-small);
 }
 
+/* タブ */
 .tabs {
     display: flex;
+    justify-content: center;
+    min-width: 100%;
     margin-bottom: 1.5rem;
-    border-bottom: 1px solid var(--text-color);
 }
 
-.tabs button {
-    flex: 1;
-    padding: 0.8rem;
-    border: none;
-    background: transparent;
-    cursor: pointer;
-    color: var(--text-color);
-}
-
-.tabs .active {
-    border-bottom: 3px solid var(--accent-color);
-    font-weight: bold;
-}
-
+/* 都道府県一覧 */
 .prefectureList {
     overflow-y: auto;
+}
+
+
+.menuButtonOpen span:nth-child(1) {
+    transform: translateY(0.8rem) rotate(45deg);
+}
+.menuButtonOpen span:nth-child(2) {
+opacity: 0;}
+.menuButtonOpen span:nth-child(3) {
+    transform: translateY(-0.8rem) rotate(-45deg);
+}
+.menuButton span {
+    transition: transform 0.3s ease, opacity 0.3s ease;
 }

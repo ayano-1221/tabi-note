@@ -28,37 +28,34 @@ export default function HamburgerMenu() {
 
   return (
     <>
-      <button type="button" className={styles.menuButton} onClick={() => setIsOpen(!isOpen)}>
+      <button
+        type="button"
+        className={`${styles.menuButton} ${isOpen ? styles.menuButtonOpen : ''}`}
+        onClick={() => setIsOpen(!isOpen)}
+        aria-label={isOpen ? 'メニューを閉じる' : 'メニューを開く'}
+      >
         <span></span>
         <span></span>
         <span></span>
       </button>
 
-      {isOpen && (
-        <div className={styles.overlay}>
-          <div className={styles.menu}>
-            <button type="button" className={styles.close} onClick={() => setIsOpen(false)} aria-label="閉じる">
-              ×
-            </button>
+      <div className={`${styles.menu} ${isOpen ? styles.menuOpen : ''}`}>
+        <Link href="/record" className={styles.recordButton} onClick={() => setIsOpen(false)}>
+          記録する
+        </Link>
 
-            <Link href="/record" className={styles.recordButton} onClick={() => setIsOpen(false)}>
-              記録する
-            </Link>
+        <div className={styles.tabs}>
+          <PrefectureButton label="訪問済み" onClick={() => setMode('visited')} />
 
-            <div className={styles.tabs}>
-              <PrefectureButton label="訪問済み" onClick={() => setMode('visited')} />
-
-              <PrefectureButton label="未訪問" onClick={() => setMode('unvisited')} />
-            </div>
-
-            {isLoaded && (
-              <div className={styles.prefectureList}>
-                <PrefectureList visited={visited} mode={mode} onSelect={() => setIsOpen(false)} />
-              </div>
-            )}
-          </div>
+          <PrefectureButton label="未訪問" onClick={() => setMode('unvisited')} />
         </div>
-      )}
+
+        {isLoaded && (
+          <div className={styles.prefectureList}>
+            <PrefectureList visited={visited} mode={mode} onSelect={() => setIsOpen(false)} />
+          </div>
+        )}
+      </div>
     </>
   );
 }
