@@ -1,10 +1,13 @@
-/* .main{
-    height: 100vh;
-} */
+.main{
+    max-width: 700px;
+    margin: 0 auto;
+    padding: 0 1rem;
+}
 
 .progress{
-    width: 7rem;
-    height: 7rem;
+    width: clamp(6rem, 30vw, 11rem);
+    height: clamp(6rem, 30vw, 11rem);
+
     border-radius:50%;
     background-color: var(--accent-color);
     color: var(--white);
@@ -12,31 +15,45 @@
     flex-direction: column;
     justify-content: center;
     align-items: center;
-    margin:3rem 0  0 3rem;
+    margin:2rem 0  0 2rem;
+
 }
 
 .map{
     max-width: 700px;
-    margin: -8rem 1rem 2rem 1rem ;
+    margin: 0 auto;
+    margin-top: -6rem;
 }
 
 .progress p:first-child {
-    font-size: 1.1rem;
-    margin-bottom: 2px;
+    font-size: clamp(.9rem, 3vw, 1.5rem);
 }
 
 .progress p:nth-child(2) {
-    font-size: 1.8rem;
+    font-size: clamp(1.5rem, 8vw, 2.5rem);
     font-weight: 500;
 }
 
 .progress p:nth-child(3) {
-    padding-left: 2rem;
+    font-size: clamp(1rem, 3vw, 2rem);
+    padding-left: 1.5rem;
 }
 
 .btnGroup{
     display: flex;
     justify-content: center;
     align-items: center;
-    gap: 12px;
+    gap: .5rem;
+    margin-top: 1rem;
+}
+
+@media screen and (min-width:768px) {
+
+.map{
+    margin-top: -10rem;
+}
+    .btnGroup{
+    gap: 1.5rem;
+    }
+    
 }

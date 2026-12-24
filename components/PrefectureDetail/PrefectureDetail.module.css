@@ -1,25 +1,28 @@
 .main {
     width: 100%;
     margin: 0 auto;
-    padding: 1rem;
+    padding: .7rem;
     max-width: 700px;
 }
 
 .contentGroup {
     display: flex;
-    justify-content: space-between;
-    gap: 1rem;
+    flex-direction: column;
+    margin: 2rem 0;
 }
 
-.contentItem {
-    width: 50%;
+.contentItem{
+    background-color: #96b18828;
+    border-radius: var(--radius-small);
+    margin: 1rem 0;
+    padding: 0 1rem;
 }
 
 .sectionTitle{
-    margin-top: 2rem;
+    margin-top: 1rem;
     margin-bottom: .5rem;
     font-weight: 400;
-    font-size: 1.5rem;
+    font-size: 1.2rem;
 }
 
 .description{
@@ -35,9 +38,20 @@
     border-radius: var(--radius-small);
     border:3px solid var(--white);
     box-shadow: 0px 0px 10px 1px #33333338;
+    
 }
 
 .contentName{
-    margin-bottom: 5rem;
+    margin: .5rem 0 1rem 0;
+    text-align: center;
 }
 
+@media screen and (min-width:768px) {
+
+.contentGroup {
+    display: flex;
+    flex-direction: row;
+    gap: 1rem;
+}
+
+}

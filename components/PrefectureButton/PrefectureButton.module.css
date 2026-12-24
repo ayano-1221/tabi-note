@@ -2,11 +2,11 @@
     display: inline-flex;
     align-items: center;
     justify-content: center;
-    gap: .5rem;
+    gap: .3rem;
 
     background-color: var(--white);
     border: 2px solid var(--sub-color);
-    padding: .7rem 1rem;
+    padding: .7rem .7rem;
     border-radius: var(--radius-small);
     transition: 0.3s;
 }
@@ -33,4 +33,13 @@
 
 .btn:hover::after{
     filter: brightness(0) invert(1);
+}
+
+@media screen and (min-width:768px) {
+
+.btn{
+    gap: .5rem;
+    padding: 1rem 1.2rem;
+    }
+
 }

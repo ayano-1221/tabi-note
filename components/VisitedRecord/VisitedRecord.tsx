@@ -37,7 +37,7 @@ export default function VisitedRecord({ code }: Props) {
           </div>
         </div>
 
-        <h2 className={styles.sectionTitle}>感想</h2>
+        <h2 className={styles.sectionTitle}>記録</h2>
 
         <p className={styles.description}>{record.impression || '感想はまだありません。'}</p>
 

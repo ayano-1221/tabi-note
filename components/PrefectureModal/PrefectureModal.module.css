@@ -16,7 +16,7 @@
     max-width: 560px;
     max-height: 80vh;
     overflow-y: auto;
-    background: #eaffda;
+    background: #e0edd0;
     border-radius: var(--radius-small);
     padding: 2rem;
 }
@@ -24,6 +24,9 @@
 .modal h2 {
     margin-bottom: 1rem;
     font-size: 1.5rem;
+    font-size: 1.5rem;
+    font-weight: 400;
+    text-align: center;
 }
 
 .close {
@@ -32,8 +35,8 @@
     right: 20px;
     border: none;
     background: none;
-    color: #1C1200;
-    font-size: 2rem;
+    color: var(--sub-color);
+    font-size: 2em;
     cursor: pointer;
 }
 
@@ -41,24 +44,33 @@
     display: grid;
     grid-template-columns: repeat(3, 1fr);
     gap: .7rem;
-    padding: 0;
-    margin: 0;
 }
 
 .list button {
     width: 100%;
-    padding: 12px 8px;
-    border: 1px solid #96B188;
-    border-radius: 8px;
-    background: #FFFEFB;
-    color: #1C1200;
+    padding: .7rem .5rem;
+    border: 1px solid var(--main-color);
+    border-radius: var(--radius-small);
+    background: var(--white);
     cursor: pointer;
-    font-family: inherit;
     transition: background 0.2s;
 }
 
+.region {
+    margin-bottom: 1.5rem;
+}
+
+.regionTitle {
+    font-size: 1rem;
+    font-weight: 400;
+    border-bottom: 1px solid var(--main-color);
+    padding-bottom: 0.5rem;
+    margin-bottom: 1rem;
+}
+
+
 .list button:hover {
-    background: #E4EBDD;
+    background: #ececec;
 }
 
 @media (max-width: 600px) {

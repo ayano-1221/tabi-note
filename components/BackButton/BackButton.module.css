@@ -1,0 +1,8 @@
+.backButton {
+    border: none;
+    cursor: pointer;
+    transform: rotate(180deg);
+   background: transparent;
+   margin-left: -.5rem;
+}
+

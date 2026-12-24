@@ -7,19 +7,25 @@ import { useEffect, useState } from 'react';
 import { useRouter } from 'next/navigation';
 
 type Props = {
-  code: number;
+  code?: number;
 };
 
 export default function RecordForm({ code }: Props) {
   const router = useRouter();
 
+  const [prefectureCode, setPrefectureCode] = useState(code ? String(code) : '');
+
   const [startDate, setStartDate] = useState('');
   const [endDate, setEndDate] = useState('');
   const [isDayTrip, setIsDayTrip] = useState(false);
   const [impression, setImpression] = useState('');
-  const [isEditing, setIsEditing] = useState(false);
 
+  const isEditing = code !== undefined;
+
+  // 編集の場合は既存の記録を読み込む
   useEffect(() => {
+    if (code === undefined) return;
+
     const records = loadVisitRecords();
     const record = records[code];
 
@@ -28,18 +34,27 @@ export default function RecordForm({ code }: Props) {
       setEndDate(record.endDate);
       setImpression(record.impression);
       setIsDayTrip(record.startDate === record.endDate);
-      setIsEditing(true);
     }
   }, [code]);
 
+  // 訪問記録を保存する
   const handleSubmit = (e: React.FormEvent<HTMLFormElement>) => {
     e.preventDefault();
 
-    const prefecture = PREFECTURES.find((item) => item.code === code);
+    const selectedCode = Number(prefectureCode);
+
+    const prefecture = PREFECTURES.find((item) => item.code === selectedCode);
 
     if (!prefecture) return;
 
     const records = loadVisitRecords();
+
+    // 新規登録先に既存記録がある場合は確認する
+    if (!isEditing && records[selectedCode]) {
+      const confirmed = window.confirm('この県にはすでに訪問記録があります。上書きしますか？');
+
+      if (!confirmed) return;
+    }
 
     const newRecord = {
       prefecture: prefecture.name,
@@ -50,10 +65,12 @@ export default function RecordForm({ code }: Props) {
 
     saveVisitRecords({
       ...records,
-      [code]: newRecord,
+      [selectedCode]: newRecord,
     });
 
     alert('訪問記録を保存しました！');
+
+    router.push(`/visited/${selectedCode}`);
   };
 
   // 訪問記録を削除する
@@ -65,7 +82,7 @@ export default function RecordForm({ code }: Props) {
     const records = loadVisitRecords();
     const newRecords = { ...records };
 
-    delete newRecords[code];
+    delete newRecords[code!];
 
     saveVisitRecords(newRecords);
 
@@ -78,7 +95,18 @@ export default function RecordForm({ code }: Props) {
     <form className={styles.form} onSubmit={handleSubmit}>
       <div className={styles.formItem}>
         <label htmlFor="prefecture">訪問都道府県</label>
-        <select id="prefecture" name="prefecture" defaultValue={code}>
+
+        <select
+          id="prefecture"
+          name="prefecture"
+          value={prefectureCode}
+          onChange={(e) => setPrefectureCode(e.target.value)}
+          required
+        >
+          <option value="" disabled>
+            都道府県を選択してください
+          </option>
+
           {PREFECTURES.map((prefecture) => (
             <option key={prefecture.code} value={prefecture.code}>
               {prefecture.name}

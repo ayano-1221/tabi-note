@@ -31,9 +31,17 @@
   color: var(--text-color);
 }
 
+.formItem input:focus,
+.formItem textarea:focus,
+.formItem select:focus {
+    outline: none;
+    border: 2px solid var(--sub-color);
+}
+
 .formItem textarea {
-  min-height: 120px;
+  min-height: 200px;
   resize: vertical;
+  font-size: .9rem;
 }
 
 .submitButton {
@@ -73,7 +81,7 @@
 .deleteButton {
     align-self: center;
     padding: 0.7rem 1.5rem;
-    border: 1px solid var(--accent-color);
+    border: 1.5px solid var(--accent-color);
     border-radius: var(--radius-small);
     background-color: transparent;
     color:var(--accent-color);
@@ -83,7 +91,7 @@
 }
 
 .deleteButton:hover {
-    background-color: #c66b5c;
+    background-color: var(--accent-color);
     color: var(--white);
     transform: translateY(-2px);
 }

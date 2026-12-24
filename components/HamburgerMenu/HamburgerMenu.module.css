@@ -1,0 +1,81 @@
+.menuButton {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    width: 2.2rem;
+    height: 1.7rem;
+    border: none;
+    background: transparent;
+    cursor: pointer;
+}
+
+.menuButton span{
+    display: block;
+    background-color: var(--white);
+    width: 100%;
+    height: 0.1rem;
+    border-radius: var(--radius-small);
+    
+}
+
+.overlay {
+    position: fixed;
+    inset: 0;
+    z-index: 1000;
+    background-color: rgba(0, 0, 0, 0.5);
+}
+
+.menu {
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: min(85%, 400px);
+    height: 100%;
+    padding: 2rem;
+    background-color: var(--white);
+    overflow-y: auto;
+}
+
+.close {
+    display: block;
+    margin-left: auto;
+    border: none;
+    background: transparent;
+    font-size: 2rem;
+    cursor: pointer;
+}
+
+.recordButton {
+    display: block;
+    padding: 1rem;
+    margin: 1rem 0 2rem;
+    text-align: center;
+    text-decoration: none;
+    background-color: var(--main-color);
+    color: var(--text-color);
+    border-radius: var(--radius-small);
+}
+
+.tabs {
+    display: flex;
+    margin-bottom: 1.5rem;
+    border-bottom: 1px solid var(--text-color);
+}
+
+.tabs button {
+    flex: 1;
+    padding: 0.8rem;
+    border: none;
+    background: transparent;
+    cursor: pointer;
+    color: var(--text-color);
+}
+
+.tabs .active {
+    border-bottom: 3px solid var(--accent-color);
+    font-weight: bold;
+}
+
+.prefectureList {
+    overflow-y: auto;
+}
