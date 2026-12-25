@@ -50,6 +50,9 @@ img {
   height: auto;
   vertical-align: bottom;
 }
+button{
+  color: var(--text-color);
+}
 
 button,
 input,
