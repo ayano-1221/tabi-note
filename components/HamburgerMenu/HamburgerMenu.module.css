@@ -22,6 +22,18 @@
     border-radius: var(--radius-small);
 }
 
+.menuButtonOpen span:nth-child(1) {
+    transform: translateY(0.8rem) rotate(45deg);
+}
+.menuButtonOpen span:nth-child(2) {
+opacity: 0;}
+.menuButtonOpen span:nth-child(3) {
+    transform: translateY(-0.8rem) rotate(-45deg);
+}
+.menuButton span {
+    transition: transform 0.3s ease, opacity 0.3s ease;
+}
+
 /* メニュー本体 */
 .menu {
     position: fixed;
@@ -32,7 +44,7 @@
     height: 100vh;
     padding: 6rem 1.5rem 2rem;
     overflow-y: auto;
-    background: #e0edd0;
+    background: #effedddd;
 
     transform: translateX(100%);
     transition: transform 0.3s ease;
@@ -41,6 +53,7 @@
 .menuOpen {
     transform: translateX(0);
 }
+
 /* 記録する */
 .recordButton {
     display: block;
@@ -58,24 +71,35 @@
 .tabs {
     display: flex;
     justify-content: center;
-    min-width: 100%;
-    margin-bottom: 1.5rem;
+    width: 100%;
+
 }
+
+.tabs button{
+    background: none;
+    border: none;
+    background-color: #dfdede;
+    border-radius: 8px 8px 0 0 ;
+    padding: 1rem 0;
+    flex: 1;
+}
+
+.tabs button.activeTab{
+    background-color: #dcedc7;
+  /* border: 2px solid #333;
+        position: relative;
+    z-index: 1; */
+}
+
+
 
 /* 都道府県一覧 */
 .prefectureList {
     overflow-y: auto;
-}
-
-
-.menuButtonOpen span:nth-child(1) {
-    transform: translateY(0.8rem) rotate(45deg);
-}
-.menuButtonOpen span:nth-child(2) {
-opacity: 0;}
-.menuButtonOpen span:nth-child(3) {
-    transform: translateY(-0.8rem) rotate(-45deg);
-}
-.menuButton span {
-    transition: transform 0.3s ease, opacity 0.3s ease;
+    background-color:  #dcedc7;
+    padding: 2rem 1rem 1rem 1rem;
+    border-radius: 0 0 8px 8px ;
+  /* border: 1px solid #333;
+        position: relative;
+    z-index: 2; */
 }

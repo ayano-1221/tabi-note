@@ -45,9 +45,21 @@ export default function HamburgerMenu() {
         </Link>
 
         <div className={styles.tabs}>
-          <PrefectureButton label="訪問済み" onClick={() => setMode('visited')} />
+          <button
+            type="button"
+            className={mode === 'visited' ? styles.activeTab : styles.tab}
+            onClick={() => setMode('visited')}
+          >
+            訪問済み
+          </button>
 
-          <PrefectureButton label="未訪問" onClick={() => setMode('unvisited')} />
+          <button
+            type="button"
+            className={mode === 'unvisited' ? styles.activeTab : styles.tab}
+            onClick={() => setMode('unvisited')}
+          >
+            未訪問
+          </button>
         </div>
 
         {isLoaded && (
