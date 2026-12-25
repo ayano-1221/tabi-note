@@ -84,7 +84,7 @@ opacity: 0;}
     background: none;
     border: none;
     background-color: #e6e6e6;
-    border-radius: 8px 8px 0 0 ;
+    border-radius: 16px 16px 0 0 ;
     padding: 1rem 0;
     flex: 1;
     cursor: pointer;
@@ -93,8 +93,8 @@ opacity: 0;}
 .tabs button.activeTab{
     background-color: #d2e4bb;
     font-size: 1.1rem;
-  /* border: 2px solid #333;
-        position: relative;
+    /* border: 2px solid #333;
+    position: relative;
     z-index: 1; */
 }
 
@@ -106,7 +106,7 @@ opacity: 0;}
     background-color:  #d2e4bb;
     padding: 2rem 1rem 1rem 1rem;
     border-radius: 0 0 8px 8px ;
-  /* border: 1px solid #333;
-        position: relative;
+    /* border: 1px solid #333;
+    position: relative;
     z-index: 2; */
 }
