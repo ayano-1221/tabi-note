@@ -4,7 +4,7 @@
   --main-color: #96B188;
   --sub-color: #556F4E;
   --bg-color: #F6F3EB;
-  --accent-color: #D69869;
+  --accent-color: #e6a26e;
   --text-color: #1c1200;
   --white: #FFFEFB;
 /* 角丸 */
@@ -13,6 +13,10 @@
   --radius-large: 24px;
 }
 
+html,
+body {
+  width: 100%;
+}
 
 body{
   background-color: var(--bg-color);
@@ -64,12 +68,9 @@ ol {
   list-style: none;
 }
 
-button {
-  color: var(--text-color);
-}
-
 /* グリッドでフッターを下に固定 */
 .layout {
+  width: 100%;
   min-height: 100vh;
   display: grid;
   grid-template-rows: auto 1fr auto;
