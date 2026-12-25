@@ -8,12 +8,13 @@ import { useRouter } from 'next/navigation';
 
 type Props = {
   code?: number;
+  initialCode?: number;
 };
 
-export default function RecordForm({ code }: Props) {
+export default function RecordForm({ code, initialCode }: Props) {
   const router = useRouter();
 
-  const [prefectureCode, setPrefectureCode] = useState(code ? String(code) : '');
+  const [prefectureCode, setPrefectureCode] = useState(String(code ?? initialCode ?? ''));
 
   const [startDate, setStartDate] = useState('');
   const [endDate, setEndDate] = useState('');
